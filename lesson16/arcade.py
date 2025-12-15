@@ -1,6 +1,6 @@
 import sys
-from rps import rps
-from guess_number import guess_number
+from games.rps import rps
+from games.guess_number import guess_number
 
 
 def play_game(name='PlayerOne'):
