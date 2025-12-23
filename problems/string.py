@@ -138,3 +138,15 @@ def count_different_chars(text='Hello World 2025'):
             spaces_count += 1
     
     print(uppercase_count, lowercase_count, digits_count, spaces_count)
+
+# 11 - Problem 🚩
+# Reverse a word with recursion
+# Input: "yusuf"
+
+def reverse_str(word='yusuf'):
+    if word == '':
+        return ''
+    else:
+        return word[-1] + reverse_str(word[:-1])
+
+print(reverse_str())
